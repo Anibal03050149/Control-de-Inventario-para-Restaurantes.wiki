@@ -1,15 +1,15 @@
-### RESUMEN EJECUTIVO
+# RESUMEN EJECUTIVO
 
 SISTEMA DE GESTION DE INVENTARIO PARA RESTAURANTE
 Sistema integral para la gestión de restaurantes, que incluye módulos de Ventas, Inventario y Reportes, esta Diseñado con una Base de Datos que cumple con los requerimientos y seguridad propuestos por el solicitante.
 
 El principal objetivo es automatizar y optimizar los procesos operativos, garantizando un flujo eficiente desde el registro de pedidos hasta el control de inventario y la generación de reportes estratégicos.
 
-# Descripción del proyecto
+### Descripción del proyecto
 
 La Tradición Poblana, S.A. de C.V. requiere un sistema integral que permita registrar ventas, controlar inventario, generar reportes, administrar usuarios y asegurar la trazabilidad de todas las operaciones. El presente proyecto desarrolla un software administrativo con integración entre módulos de ventas, inventario, reportes y seguridad.
 
-# Problema Identificado
+### Problema Identificado
 Actualmente el restaurante registra entradas, salidas y consumos de forma manual, lo que provoca:
 
 * Desabasto o sobreabasto de materias primas.
@@ -18,7 +18,7 @@ Actualmente el restaurante registra entradas, salidas y consumos de forma manual
 * Imposibilidad de planificar costos y compras.
 * Retrasos en cocina y menor calidad en el servicio.
 
-# Solución
+### Solución
 Implementación de un sistema de control de ventas e inventario integrado, automatizando:
 
 * Registro de pedidos.
@@ -28,7 +28,7 @@ Implementación de un sistema de control de ventas e inventario integrado, autom
 * Seguridad con roles y auditoría
 * Base de datos normalizada y trazabilidad completa
 
-# Arquitectura general
+### Arquitectura general
 
 * Aplicación web desarrollada en Java/Spring Boot.
 * Base de datos relacional (SQL Server).
@@ -37,7 +37,7 @@ Implementación de un sistema de control de ventas e inventario integrado, autom
 * Gestión de versiones con branches: master, develop y branches por tarea.
 * Despliegue local o en la nube (Heroku).
 
-# Características principales
+### Características principales
 
 * Módulo de Ventas: Registro de pedidos, historial de ventas y actualización automática del inventario.
 * Módulo de Inventario: Control de entradas y salidas de insumos, alertas de stock y caducidad, ajustes por merma y exportación a Excel/PDF.
@@ -46,7 +46,7 @@ Implementación de un sistema de control de ventas e inventario integrado, autom
 * Base de Datos: Estructura escalable y segura, normalización mínima 3FN, cifrado de contraseñas.
 * Interfaz de Usuario: Diseño intuitivo y adaptado para tabletas y computadoras, con colores y elementos visuales adecuados para entornos de cocina.
 
-# Objetivos del Proyecto
+### Objetivos del Proyecto
 
 * Garantizar eficiencia operativa mediante la integración de módulos.
 * Asegurar trazabilidad y control de todos los procesos del restaurante.
@@ -55,7 +55,7 @@ Implementación de un sistema de control de ventas e inventario integrado, autom
 
 Este sistema está diseñado para mejorar la productividad, precisión y seguridad en la operación del restaurante, integrando todas las áreas en una única solución tecnológica.
 
-# Tabla de Contenidos
+### Tabla de Contenidos
 
 * Resumen Ejecutivo
 * Arquitectura del Sistema
