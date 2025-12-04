@@ -1,7 +1,8 @@
 
-# Diagrama
+## Diagrama
 
-<p class="has-line-data" data-line-start="0" data-line-end="23">
+<p class="has-line-data" data-line-start="0" data-line-end="22">
+
 ┌────────────────────────┐<br>
 │       Front-End        │<br>
 │     HTML / CSS / JS    │<br>
