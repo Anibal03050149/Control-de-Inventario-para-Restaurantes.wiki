@@ -3,7 +3,6 @@
 - [Arquitectura del Sistema](#arquitectura-del-sistema)
 - [Requerimientos Técnicos](#requerimientos-técnicos)
 - [Instalación del Ambiente](#instalación-del-ambiente)
-- [Ejecución de Pruebas](#ejecución-de-pruebas)
 - [Implementación en Producción](#implementación-de-producción)
 - [Configuración del Sistema](#configuración-del-sistema)
 - [Manual del Usuario Final](#manual-de-usuario)
