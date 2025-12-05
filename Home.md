@@ -10,7 +10,7 @@ El software genera reportes que permiten analizar tendencias, costos y niveles d
 
 Finalmente, la trazabilidad de cada movimiento (entradas, salidas y ajustes) fortalece la transparencia y la administración del negocio, creando una base sólida para su crecimiento y la profesionalización de sus procesos.
 
-#### Por tal motivo, se muestra la siguiente tabla que integra la creación y el funcionamiento del software para la gestión y control del inventario:
+#### Para la creación y gestión de nuestro software se cuenta con la siguiente información:
 
 
 ## Tabla de Contenidos
@@ -19,7 +19,6 @@ Finalmente, la trazabilidad de cada movimiento (entradas, salidas y ajustes) for
 - [Arquitectura del Sistema](#arquitectura-del-sistema)
 - [Requerimientos Técnicos](#requerimientos-técnicos)
 - [Instalación del Ambiente](#instalación-del-ambiente)
-- [Ejecución de Pruebas](#ejecución-de-pruebas)
 - [Implementación en Producción](#implementación-de-producción)
 - [Configuración del Sistema](#configuración-del-sistema)
 - [Manual del Usuario Final](#manual-de-usuario)
