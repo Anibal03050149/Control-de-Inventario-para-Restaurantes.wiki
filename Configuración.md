@@ -1,11 +1,15 @@
 ## CONFIGURACION
 
-### Requisitos previos:
+### Archivos clave
 
-* Instalar Java 17
-* Instalar SQL SERVER
-* Crear la base de datos: spring.datasource.url=jdbc:mysql://localhost:3306/tradicion_poblana
-spring.datasource.username=root
-spring.datasource.password=TU_PASSWORD
+* /src/main/resources/application.properties
+* /config/security
+* /config/inventory-config
+* .env (para variables sensibles)
 
-security.jwt.secret=CAMBIAR_SECRET
+### Variables necesarias
+
+* DB_HOST
+* DB_USER
+* DB_PASSWORD
+* JWT_SECRET
