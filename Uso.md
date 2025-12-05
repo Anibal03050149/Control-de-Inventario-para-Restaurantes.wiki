@@ -1,4 +1,4 @@
-##MANUAL DEL USUARIO FINAL
+## MANUAL DEL USUARIO FINAL
 
 
 #### Módulo de Ventas
@@ -18,7 +18,7 @@
 * Rojo = crítico
 * Ajustar mermas y desperdicios.
 
-### Manual del Administrador
+## MANUAL DEL ADMINISTRADOR
 
 * Crear y editar usuarios.
 * Definir roles: Administrador, Cocina, Auxiliar, Ventas.
