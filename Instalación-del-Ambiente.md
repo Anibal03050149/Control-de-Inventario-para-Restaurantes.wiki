@@ -8,7 +8,7 @@ cd proyecto-tradicion-poblana
 
 Requisitos previos:
 * Instalar Java 17
-* Instalar MySQL 8
+* Instalar SQLSERVER
 * Crear la base de datos:
 
 CREATE DATABASE tradicion_poblana;
