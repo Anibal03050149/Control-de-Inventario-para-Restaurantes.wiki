@@ -1,5 +1,5 @@
 
-## ARQUITECTURA
+## Arquitectura del Sistema
 
    * Frontend:
             - HTML - CSS - JS - Bootstrap - Tablet UI. 
