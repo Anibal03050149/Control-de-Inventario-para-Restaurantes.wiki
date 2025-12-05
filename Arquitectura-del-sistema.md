@@ -12,8 +12,8 @@ requirementDiagram
     type:Frontend 
     }
 
-   Frontend (HTML - CSS - JS - Bootstrap - Tablet UI)   -  REST API -> Backend API (Java 17 – Spring Boot – Maven              
-     Control de inventario, ventas y reportes ) - JPA/Hibernate -> Base de Datos (SQL Server, tablas: Insumos, Platillos, Entradas, Salidas, 
+   Frontend (HTML - CSS - JS - Bootstrap - Tablet UI)   -  satisfies -> Backend API (Java 17 – Spring Boot – Maven              
+     Control de inventario, ventas y reportes ) - satisfies -> Base de Datos (SQL Server, tablas: Insumos, Platillos, Entradas, Salidas, 
  Historial, Usuarios, Roles )
 
 
