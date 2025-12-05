@@ -12,17 +12,18 @@ Finalmente, la trazabilidad de cada movimiento (entradas, salidas y ajustes) for
 
 #### Por tal motivo, se muestra la siguiente tabla que integra la creación y el funcionamiento del software para la gestión y control del inventario:
 
+
 ## Tabla de Contenidos
 
-* Resumen Ejecutivo
-* Arquitectura del Sistema
-* Requerimientos Técnicos
-* Instalación del Ambiente
-* Ejecución de Pruebas
-* Implementación en Producción
-* Configuración del Sistema
-* Manual del Usuario Final
-* Manual del Administrador
-* Contribución al Proyecto
-* Roadmap
-* Demo y Artefactos
+- [Resumen Ejecutivo](#Resumen Ejecutivo)
+- [Arquitectura del Sistema](#Arquitectura del Sistema)
+- [Requerimientos Técnicos](#Requerimientos Técnicos)
+- [Instalación del Ambiente](#Instalación del Ambiente)
+- [Ejecución de Pruebas](#Ejecución de Pruebas)
+- [Implementación en Producción](#Implementación de Producción)
+- [Configuración del Sistema](#Configuración del Sistema)
+- [Manual del Usuario Final](#Manual de Usuario)
+- [Manual del Administrador](#Manual del Administrador)
+- [Contribución al Proyecto](#Contribución al Proyecto)
+- [RoadMap](#RoadMap)
+- [Demo y Artefactos](#Demo y Artefactos)
