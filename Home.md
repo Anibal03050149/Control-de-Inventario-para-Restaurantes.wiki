@@ -10,9 +10,9 @@ El software genera reportes que permiten analizar tendencias, costos y niveles d
 
 Finalmente, la trazabilidad de cada movimiento (entradas, salidas y ajustes) fortalece la transparencia y la administración del negocio, creando una base sólida para su crecimiento y la profesionalización de sus procesos.
 
-##### Por tal motivo, se muestra la siguiente tabla que integra la creación y el funcionamiento del software para la gestión y control del inventario:
+#### Por tal motivo, se muestra la siguiente tabla que integra la creación y el funcionamiento del software para la gestión y control del inventario:
 
-### Tabla de Contenidos
+## Tabla de Contenidos
 
 * Resumen Ejecutivo
 * Arquitectura del Sistema
