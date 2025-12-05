@@ -1,4 +1,4 @@
-## INSTALACION
+## Instalación del Ambiente
 
 #### 1. Clonar el repositorio
 git clone https://github.com/usuario/proyecto-tradicion-poblana.git
